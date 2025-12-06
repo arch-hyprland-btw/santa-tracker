@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Ewert&display=swap');
+
+html {
+    margin-top: 65%;
+}
+
+img{
+    width: 100px;
+}
+
+body {
+    font-family: 'Ewert', serif;
+    text-align: center;
+    background-color: #da2c38;
+    color: #226f54;
+}
